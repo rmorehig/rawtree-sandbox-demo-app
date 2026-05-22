@@ -1,0 +1,14 @@
+{
+  "name": "rawtree-sandbox-demo-app",
+  "version": "1.0.0",
+  "description": "Minimal Node.js app for RawTree Firecracker sandbox demos.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "demo": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
